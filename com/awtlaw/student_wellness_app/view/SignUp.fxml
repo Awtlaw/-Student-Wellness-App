@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<StackPane xmlns="http://javafx.com/javafx/25"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.awtlaw.student_wellness_app.controller.SignUpController"
+           style="-fx-background-color: #F8FAFC;">
+
+   <VBox spacing="15" alignment="CENTER" maxWidth="350">
+
+      <padding>
+         <Insets top="40" bottom="40" left="30" right="30"/>
+      </padding>
+
+      <!-- Title -->
+      <Label text="Create Account">
+         <font>
+            <Font size="24"/>
+         </font>
+      </Label>
+
+      <Label text="Join to start tracking your wellness">
+         <font>
+            <Font size="14"/>
+         </font>
+      </Label>
+
+      <!-- Username -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Username*"/>
+         <TextField fx:id="tf_username"
+                    promptText="Choose a username"
+                    maxWidth="300"
+                    style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Student ID -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Student ID*"/>
+         <TextField fx:id="tf_stu_id"
+                    promptText="Enter your student ID"
+                    maxWidth="300"
+                    style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Email -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Email*"/>
+         <TextField fx:id="tf_email"
+                    promptText="example@email.com"
+                    maxWidth="300"
+                    style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Password -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Password*"/>
+         <PasswordField fx:id="tf_password"
+                        promptText="Create a password"
+                        maxWidth="300"
+                        style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Confirm Password -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Confirm Password*"/>
+         <PasswordField fx:id="tf_confirm_password"
+                        promptText="Confirm your password"
+                        maxWidth="300"
+                        style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Button -->
+      <Button text="Create Account"
+              fx:id="ca_button"
+              onAction="#handleCreateAccount"
+              maxWidth="300"
+              style="-fx-background-color: #4f46e5; -fx-text-fill: white; -fx-background-radius: 8;"/>
+
+      <!-- Login Link -->
+      <HBox spacing="5" alignment="CENTER">
+         <Label text="Already have an account?"/>
+         <Hyperlink text="Login" onAction="#goToLogIn"/>
+      </HBox>
+
+   </VBox>
+
+</StackPane>

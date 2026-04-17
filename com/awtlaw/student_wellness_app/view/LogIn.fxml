@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<StackPane xmlns="http://javafx.com/javafx/25"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.awtlaw.student_wellness_app.controller.LogInController"
+           style="-fx-background-color: #F8FAFC;">
+
+   <VBox spacing="15" alignment="CENTER" maxWidth="350">
+
+      <padding>
+         <Insets top="40" bottom="40" left="30" right="30"/>
+      </padding>
+
+      <!-- Title -->
+      <Label text="Welcome Back">
+         <font>
+            <Font size="24"/>
+         </font>
+      </Label>
+
+      <Label text="Sign in to continue tracking your wellness">
+         <font>
+            <Font size="14"/>
+         </font>
+      </Label>
+
+      <!-- Student ID -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Student ID*"/>
+         <TextField fx:id="tf_stu_id"
+                    promptText="Enter your student ID"
+                    maxWidth="300"
+                    style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Password -->
+      <VBox spacing="5" alignment="CENTER_LEFT">
+         <Label text="Password*"/>
+         <PasswordField fx:id="tf_password"
+                        promptText="Enter your password"
+                        maxWidth="300"
+                        style="-fx-background-color: #F1F5F9; -fx-background-radius: 8;"/>
+      </VBox>
+
+      <!-- Login Button -->
+      <Button text="Login"
+              fx:id="login_button"
+              onAction="#handleLogin"
+              maxWidth="300"
+              style="-fx-background-color: #4f46e5; -fx-text-fill: white; -fx-background-radius: 8;"/>
+
+      <!-- Register Link -->
+      <HBox spacing="5" alignment="CENTER">
+         <Label text="Don't have an account?"/>
+         <Hyperlink text="Register" onAction="#goToSignUp"/>
+      </HBox>
+
+   </VBox>
+
+</StackPane>
