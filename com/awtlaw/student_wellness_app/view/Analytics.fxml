@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.awtlaw.student_wellness_app.controller.AnalyticsController"
+            style="-fx-background-color: #f5f7fa;">
+
+    <!-- ================= HEADER ================= -->
+    <top>
+        <VBox spacing="5" style="-fx-padding: 20;">
+            <Label text="Health Insights"
+                   style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+            <Label text="Track your wellness patterns over time"
+                   style="-fx-text-fill: #6b7280;"/>
+        </VBox>
+    </top>
+
+    <!-- ================= TABS ================= -->
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE"
+                 style="-fx-background-color: transparent;">
+
+            <!-- ================= MOOD vs WEATHER ================= -->
+            <Tab text="Mood vs Weather">
+                <VBox spacing="10" style="-fx-padding: 20;">
+
+                    <Label text="Mood Distribution by Weather"
+                           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                    <Label text="How weather affects your mood"
+                           style="-fx-text-fill: #6b7280;"/>
+
+                    <BarChart fx:id="moodWeatherChart" prefHeight="400">
+
+                        <xAxis>
+                            <CategoryAxis label="Weather Condition"/>
+                        </xAxis>
+
+                        <yAxis>
+                            <NumberAxis label="Mood Score"/>
+                        </yAxis>
+
+                    </BarChart>
+
+                </VBox>
+            </Tab>
+
+            <!-- ================= SLEEP TRENDS ================= -->
+            <Tab text="Sleep Trends">
+                <VBox spacing="10" style="-fx-padding: 20;">
+
+                    <Label text="Sleep Pattern Over Time"
+                           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                    <Label text="Track your sleep consistency"
+                           style="-fx-text-fill: #6b7280;"/>
+
+                    <LineChart fx:id="sleepChart" prefHeight="400">
+
+                        <xAxis>
+                            <CategoryAxis label="Date"/>
+                        </xAxis>
+
+                        <yAxis>
+                            <NumberAxis label="Hours of Sleep"/>
+                        </yAxis>
+
+                    </LineChart>
+
+                </VBox>
+            </Tab>
+
+            <!-- ================= HYDRATION ================= -->
+            <Tab text="Hydration">
+                <VBox spacing="10" style="-fx-padding: 20;">
+
+                    <Label text="Water Intake Trends"
+                           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                    <BarChart fx:id="waterChart" prefHeight="400">
+
+                        <xAxis>
+                            <CategoryAxis label="Day"/>
+                        </xAxis>
+
+                        <yAxis>
+                            <NumberAxis label="Glasses of Water"/>
+                        </yAxis>
+
+                    </BarChart>
+
+                </VBox>
+            </Tab>
+
+            <!-- ================= ACTIVITY ================= -->
+            <Tab text="Activity">
+                <VBox spacing="10" style="-fx-padding: 20;">
+
+                    <Label text="Exercise Activity"
+                           style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+                    <LineChart fx:id="activityChart" prefHeight="400">
+
+                        <xAxis>
+                            <CategoryAxis label="Date"/>
+                        </xAxis>
+
+                        <yAxis>
+                            <NumberAxis label="Minutes Active"/>
+                        </yAxis>
+
+                    </LineChart>
+
+                </VBox>
+            </Tab>
+
+        </TabPane>
+    </center>
+
+</BorderPane>
