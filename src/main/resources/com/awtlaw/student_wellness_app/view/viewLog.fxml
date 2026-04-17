@@ -1,14 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+        <?import javafx.scene.control.*?>
+        <?import javafx.scene.layout.*?>
+        <?import javafx.geometry.Insets?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.awtlaw.student_wellness_app.controller.viewLog"
-            prefHeight="400.0" prefWidth="600.0">
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.awtlaw.student_wellness_app.controller.ViewLogController"
+      spacing="15"
+      style="-fx-padding: 25; -fx-background-color: #f5f7fa;">
 
-</AnchorPane>
+<!-- HEADER -->
+<VBox spacing="5">
+    <Label text="Health Logs"
+           style="-fx-font-size: 24px; -fx-font-weight: bold;" />
+
+    <Label text="View all your recorded health entries"
+           style="-fx-text-fill: #6b7280;" />
+</VBox>
+
+<!-- TABLE -->
+    <TableView fx:id="tableLogs"
+               style="-fx-background-color: white; -fx-border-radius: 10; -fx-background-radius: 10;">
+
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+        </columnResizePolicy>
+
+        <columns>
+            <TableColumn fx:id="colDate" text="Date" />
+            <TableColumn fx:id="colMood" text="Mood" />
+            <TableColumn fx:id="colSleep" text="Sleep Hours" />
+            <TableColumn fx:id="colWater" text="Water Intake" />
+            <TableColumn fx:id="colExercise" text="Exercise" />
+            <TableColumn fx:id="colWeather" text="Weather" />
+        </columns>
+
+    </TableView>
+
+</VBox>

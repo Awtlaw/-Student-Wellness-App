@@ -1,14 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.awtlaw.student_wellness_app.controller.HealthLog"
-            prefHeight="400.0" prefWidth="600.0">
+<ScrollPane fitToWidth="true" style="-fx-background:#f8fafc;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.awtlaw.student_wellness_app.controller.HealthLogController">
 
-</AnchorPane>
+<content>
+
+    <VBox spacing="20" style="-fx-padding:40;">
+
+        <!-- PAGE TITLE -->
+        <VBox spacing="5">
+            <Label style="-fx-font-size:28px; -fx-font-weight:bold;" text="Log Health Data" />
+
+            <Label style="-fx-text-fill:#64748b; -fx-font-size:14px;" text="Record your daily health metrics" />
+        </VBox>
+
+        <!-- FORM CARD -->
+        <VBox maxWidth="650" spacing="20" style="-fx-background-color:white;                          -fx-padding:30;                          -fx-background-radius:10;                          -fx-border-radius:10;                          -fx-border-color:#e2e8f0;">
+
+            <!-- Mood -->
+            <VBox spacing="6">
+                <Label text="Mood" />
+                <ComboBox fx:id="moodBox" prefHeight="40" prefWidth="410.0" promptText="Select your mood" style="-fx-background-radius:8;" />
+            </VBox>
+
+            <!-- Sleep -->
+            <VBox spacing="6">
+                <Label text="Sleep Hours" />
+                <TextField fx:id="sleepField" prefHeight="40" promptText="e.g., 7.5" style="-fx-background-radius:8;" />
+            </VBox>
+
+            <!-- Water -->
+            <VBox spacing="6">
+                <Label text="Water Intake (glasses)" />
+                <TextField fx:id="waterField" prefHeight="40" promptText="e.g., 8" style="-fx-background-radius:8;" />
+            </VBox>
+
+            <!-- Exercise -->
+            <VBox spacing="6">
+                <Label text="Exercise" />
+                <TextField fx:id="exerciseField" prefHeight="40" promptText="e.g., 30 min jogging" style="-fx-background-radius:8;" />
+            </VBox>
+
+            <!-- City -->
+            <VBox spacing="6">
+                <Label text="City" />
+                <TextField fx:id="cityField" prefHeight="40" promptText="e.g., Accra" style="-fx-background-radius:8;" />
+            </VBox>
+
+            <!-- BUTTONS -->
+            <HBox spacing="15">
+
+                <Button fx:id="saveBtn" onAction="#handleSave" prefHeight="40" prefWidth="200" style="-fx-background-color:#020617;                                    -fx-text-fill:white;                                    -fx-font-weight:bold;                                    -fx-background-radius:8;" text="Save Entry" />
+
+                <Button onAction="#goBack" prefHeight="40" prefWidth="200" style="-fx-background-color:white;                                    -fx-border-color:#cbd5f5;                                    -fx-border-radius:8;                                    -fx-background-radius:8;" text="Back to Dashboard" />
+
+            </HBox>
+
+        </VBox>
+
+    </VBox>
+
+</content>
+
+</ScrollPane>

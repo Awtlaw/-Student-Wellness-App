@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.awtlaw.student_wellness_app.controller.HomeController"
+      spacing="20"
+      style="-fx-padding: 25; -fx-background-color: #f5f7fa;">
+
+    <!-- ================= WELCOME ================= -->
+    <VBox spacing="5">
+        <Label fx:id="lbl_welcome"
+               text="Welcome back,"
+               style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+        <Label text="Here's your health overview for today"
+               style="-fx-text-fill: #6b7280;"/>
+    </VBox>
+
+    <!-- ================= WEATHER ================= -->
+    <VBox style="-fx-background-color: white;
+                 -fx-padding: 15;
+                 -fx-background-radius: 10;
+                 -fx-border-radius: 10;
+                 -fx-border-color: #e5e7eb;">
+
+        <Label text="Current Weather" style="-fx-text-fill: #6b7280;"/>
+        <Label text="72°F" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+        <Label text="Sunny"/>
+    </VBox>
+
+    <!-- ================= HEALTH SUMMARY ================= -->
+    <VBox spacing="10">
+
+        <Label text="Health Summary"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <HBox spacing="15">
+
+            <!-- Sleep Card -->
+            <VBox prefWidth="200"
+                  style="-fx-background-color: white;
+                         -fx-padding: 15;
+                         -fx-background-radius: 10;
+                         -fx-border-color: #e5e7eb;
+                         -fx-border-radius: 10;">
+
+                <Label text="Sleep Hours" style="-fx-text-fill: #6b7280;"/>
+                <Label text="7.5" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+                <Label text="hours last night"/>
+            </VBox>
+
+            <!-- Mood Card -->
+            <VBox prefWidth="200"
+                  style="-fx-background-color: white;
+                         -fx-padding: 15;
+                         -fx-background-radius: 10;
+                         -fx-border-color: #e5e7eb;
+                         -fx-border-radius: 10;">
+
+                <Label text="Mood" style="-fx-text-fill: #6b7280;"/>
+                <Label text="Happy" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+                <Label text="current feeling"/>
+            </VBox>
+
+            <!-- Water Card -->
+            <VBox prefWidth="200"
+                  style="-fx-background-color: white;
+                         -fx-padding: 15;
+                         -fx-background-radius: 10;
+                         -fx-border-color: #e5e7eb;
+                         -fx-border-radius: 10;">
+
+                <Label text="Water Intake" style="-fx-text-fill: #6b7280;"/>
+                <Label text="6" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+                <Label text="glasses today"/>
+            </VBox>
+
+        </HBox>
+
+    </VBox>
+
+    <!-- ================= ACTION BUTTONS ================= -->
+    <HBox spacing="15">
+
+        <Button text="Log Health Data"
+                prefHeight="40"
+                maxWidth="Infinity"
+                HBox.hgrow="ALWAYS"
+                style="-fx-background-color: #111827; -fx-text-fill: white;"/>
+
+        <Button text="View Insights"
+                prefHeight="40"
+                maxWidth="Infinity"
+                HBox.hgrow="ALWAYS"/>
+
+    </HBox>
+
+</VBox>

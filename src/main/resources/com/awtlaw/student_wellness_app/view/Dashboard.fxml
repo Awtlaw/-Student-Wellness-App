@@ -1,14 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.awtlaw.student_wellness_app.controller.Dashboard"
-            prefHeight="400.0" prefWidth="600.0">
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.awtlaw.student_wellness_app.controller.DashboardController">
 
-</AnchorPane>
+    <!-- ================= LEFT SIDEBAR ================= -->
+    <left>
+        <VBox spacing="15" style="-fx-background-color: #ffffff; -fx-padding: 20;" prefWidth="200">
+
+            <Label text="Health &amp; Wellness"
+                   style="-fx-font-size: 16px; -fx-font-weight: bold;" />
+
+            <Button text="Dashboard" onAction="#loadHome" maxWidth="Infinity"/>
+            <Button text="Log Health" onAction="#loadHealthLog" maxWidth="Infinity"/>
+            <Button text="View Logs" onAction="#loadViewLogs" maxWidth="Infinity"/>
+            <Button text="Insights" onAction="#loadAnalytics" maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Logout" onAction="#handleLogout" maxWidth="Infinity"/>
+
+        </VBox>
+    </left>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <center>
+        <StackPane fx:id="contentArea"
+                   style="-fx-background-color: #f5f7fa;"/>
+    </center>
+
+</BorderPane>
